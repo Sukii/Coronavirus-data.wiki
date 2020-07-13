@@ -8,7 +8,7 @@ Here "w" is the fitness of the population and "z" is the trait of the population
 
 First let us note that covariance is the raw (un-normalised) version of correlation.
  
-cor(x,y) = cov(x,y)/(&sigma;(x)&sigma(y)).
+cor(x,y) = cov(x,y)/(&sigma;(x)&sigma;(y)).
 
 So the kind of correlations we have been looking at from corona virus data, suddenly becomes relevant through these magical formulas of Price.
 
