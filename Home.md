@@ -1,11 +1,19 @@
-Welcome to the Coronavirus-data wiki!
+# Welcome to the Coronavirus-data wiki!
 
-There is this famous Price's model:
+## [Price Equation](https://en.wikipedia.org/wiki/Price_equation)
 
-https://en.wikipedia.org/wiki/Price%27s_model
+&Delta;z = (1/w) &sum;<sub>i</sub> cov(w<sub>i</sub>,z) + (1/w) &sum;<sub>i</sub>E(w<sub>i</sub>&Delta;z)
 
-We will be using this data to explain some aspects of the model and its implied consequences.
+Here "w" is the fitness of the population and "z" is the trait of the population (loosely associated with a phenotype, genotype, etc.).
 
-This page will discuss about Coronavirus-data and the society that produced it.
+First let us note that covariance is the raw (un-normalised) version of correlation.
+ 
+cor(x,y) = cov(x,y)/(&sigma;(x)&sigma(y)).
 
-We will be analysing each and every country using the data presented.
+So the kind of correlations we have been looking at from corona virus data, suddenly becomes relevant through these magical formulas of Price.
+
+The corona virus death rate of each country then becomes an important way to measure fitness of the population. The other parameters, like the obesity, percentage of people over 65, hospital beds per million, blood group etc. are then either individual propensities or collective cultural traits. Of course, we do not blame the individual entirely, as most of these are traits are an off-shoot of the collective ambience that he lives in, although he can be blamed only in as much as he has not rebelled against it or not developed consciousness to realise it. Our attempt is also an endeavour to raise such a consciousness.
+ 
+
+
+
