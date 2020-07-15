@@ -13,7 +13,11 @@ cor(x,y) = cov(x,y)/(&sigma;(x)&sigma;(y)).
 So the kind of correlations we have been looking at from corona virus data, suddenly becomes relevant through these magical formulas of Price.
 
 The corona virus death rate of each country then becomes an important way to measure fitness of the population. The other parameters, like the obesity, percentage of people over 65, hospital beds per million, blood group etc. are then either individual propensities or collective cultural traits. Of course, we do not blame the individual entirely, as most of these are traits are an off-shoot of the collective ambience that he lives in, although he can be blamed only in as much as he has not rebelled against it or not developed consciousness to realise it. Our attempt is also an endeavour to raise such a consciousness.
- 
+
+
+Recent news on rapid decrease in fertility [here](https://www.bbc.com/news/health-53409521)
+
+
 
 
 
