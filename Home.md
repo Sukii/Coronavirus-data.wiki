@@ -1,5 +1,8 @@
 # Welcome to the Coronavirus-data wiki!
 
+
+Before we move into serious discussions, please take a look at the [correlations] (https://github.com/Sukii/Coronavirus-data/blob/master/covid-correlations.md) obtained from Coronavirus data to get a feel of the data. 
+
 ## [Price Equation](https://en.wikipedia.org/wiki/Price_equation)
 
 &Delta;z = (1/w) &sum;<sub>i</sub> cov(w<sub>i</sub>,z) + (1/w) &sum;<sub>i</sub>E(w<sub>i</sub>&Delta;z)
