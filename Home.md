@@ -17,6 +17,8 @@ The corona virus death rate of each country then becomes an important way to mea
 
 Recent news on rapid decrease in fertility [here](https://www.bbc.com/news/health-53409521)
 
+Fatality data is reported [here](https://ibrahimtaher.com/40-worldwide-studies-concluded-covid19s-mortality-is-low-comparable-to-the-flu/)
+
 
 
 
