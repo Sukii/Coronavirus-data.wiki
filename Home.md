@@ -1,7 +1,7 @@
 # Welcome to the Coronavirus-data wiki!
 
 
-Before we move into serious discussions, please take a look at the [correlations] (https://github.com/Sukii/Coronavirus-data/blob/master/covid-correlations.md) obtained from Coronavirus data to get a feel of the data. 
+Before we move into serious discussions, please take a look at the [correlations](https://github.com/Sukii/Coronavirus-data/blob/master/covid-correlations.md) obtained from Coronavirus data to get a feel of the data. 
 
 ## [Price Equation](https://en.wikipedia.org/wiki/Price_equation)
 
