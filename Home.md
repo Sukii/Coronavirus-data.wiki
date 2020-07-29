@@ -17,8 +17,7 @@ So the kind of correlations we have been looking at from corona virus data, sudd
 
 The corona virus death rate of each country then becomes an important way to measure fitness of the population. The other parameters, like the obesity, percentage of people over 65, hospital beds per million, blood group etc. are then either individual propensities or collective cultural traits. Of course, we do not blame the individual entirely, as most of these are traits are an off-shoot of the collective ambience that (s)he lives in, although (s)he can be blamed only in as much as (s)he has not rebelled against it or not developed consciousness to realise it. Our attempt is also an endeavour to raise such a consciousness.
 
-
-Recent news on rapid decrease in fertility [here](https://www.bbc.com/news/health-53409521)
+Population growth data is [here](https://github.com/Sukii/Coronavirus-data/blob/master/data/population-growth.csv). Recent news on rapid decrease in fertility [here](https://www.bbc.com/news/health-53409521)
 
 Fatality rate reported [here](https://ibrahimtaher.com/40-worldwide-studies-concluded-covid19s-mortality-is-low-comparable-to-the-flu/) also raises new questions on the unscientific nature of governance of our present society. 
 
