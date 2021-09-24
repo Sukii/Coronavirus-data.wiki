@@ -19,7 +19,7 @@ The corona virus death rate of each country then becomes an important way to mea
 
 Population growth data is [here](https://github.com/Sukii/Coronavirus-data/blob/master/data/population-growth.csv) that was obtained from [wikipedia](https://en.wikipedia.org/wiki/List_of_countries_by_past_and_estimated_future_population). Recent news on rapid decrease in fertility [here](https://www.bbc.com/news/health-53409521)
 
-Fatality rate reported [here](https://ibrahimtaher.com/40-worldwide-studies-concluded-covid19s-mortality-is-low-comparable-to-the-flu/) also raises new questions on the unscientific nature of governance of our present society. 
+Fatality rate reported [here](https://ibrahimtaher.com/40-worldwide-studies-concluded-covid19s-mortality-is-low-comparable-to-the-flu/) also raises some questions but it has now become clear that this Covid-19 has much higher fatality than common flu.
 
 
 
